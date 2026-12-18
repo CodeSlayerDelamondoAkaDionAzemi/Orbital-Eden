@@ -1,0 +1,24 @@
+/* Vet inte om du har ändrat något i ordinarie css så jag gjorde en annan css för att bevara de eventuella ändringar som är gjorda i den ordinarie css filen. Om du har ändrat i css så har du inte pushat ändringarna så att jag kan komma ät dem */
+/* Flytta gärna koden från denna css filen till den ordinarie css filen */
+body{
+    background-color: #e7e0d6;
+}
+.bild{
+    width: 500px;
+    height: 500px;
+    margin-left: 100px;
+}
+.slogan{
+    font-size: 35px;
+    font-style: italic;
+}
+.intro{
+    font-size: 25px;
+}
+.box{ /*pallar inte använda grid, fixa gärna en grid om du vill*/
+    margin-left: 250px; /*Använder margin-left och width istället för så det får du gärna ändra om du gör en grid*/
+    width: 1400px;
+    height:auto;
+    border: 3px solid black;
+    font-size: 25px;
+}
