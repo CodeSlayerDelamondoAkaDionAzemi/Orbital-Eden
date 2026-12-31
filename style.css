@@ -1,12 +1,45 @@
+/* sådär fixade lite css och ändrade lite grann på innehållet men om de finns något du vill ändra så får du gärna göra de eller säga till, glöm inte att pusha sen när du är klar. ;) */
 
-header,p {
-    text-align: center;
-}
-header, p {
-    text-align: center;
+
+* {
+    box-sizing: border-box;
 }
 
 body {
+    margin: 0;
+    padding: 0;
     background-color: #e7e0d6;
+}
 
+.container {
+    display: grid;
+    grid-template-columns: 105px 1fr;
+    grid-template-rows: auto 1fr;
+    min-height: 100vh;
+}
+
+.sidebar {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    background-color: #e7e0d6;
+    border-right: 1px solid black;
+}
+
+.topbar {
+    grid-column: 2;
+    grid-row: 1;
+    background-color: #e7e0d6;
+    border-bottom: 1px solid black;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.innehåll {
+    grid-column: 2;
+    grid-row: 2;
+    background-color: #e7e0d6;
+    padding: 30px;
 }
